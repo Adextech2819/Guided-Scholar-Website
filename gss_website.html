@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guided Scholar School</title>
+    <!-- Bootstrap CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      /* Palette: purple (#5D3FD3), gold (#D4AF37), white (#FFFFFF), red accent (#D32F2F) */
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background-color: #ffffff;
+        color: #222222;
+      }
+      header {
+        background: linear-gradient(135deg, #5d3fd3 0%, #4b2cc1 70%);
+        color: #ffffff;
+        padding: 2rem 1rem;
+        text-align: center;
+        box-shadow: 0 4px 18px rgba(93, 63, 211, 0.15);
+      }
+      header h1 {
+        margin: 0;
+        font-size: 2.5rem;
+        letter-spacing: 0.5px;
+      }
+      nav a {
+        color: #ffffff;
+        margin: 0 1rem;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      nav a:hover {
+        color: #d4af37; /* gold on hover */
+        text-decoration: none;
+      }
+      section {
+        padding: 4rem 1rem;
+      }
+      .bg-light {
+        background-color: #faf8f6; /* soft off-white to contrast with white */
+      }
+      .btn-primary {
+        background-color: #5d3fd3;
+        border: 2px solid #d4af37; /* gold border */
+        color: #ffffff;
+        padding: 0.5rem 1rem;
+        font-weight: 600;
+      }
+      .btn-primary:hover {
+        background-color: #4b2cc1;
+        border-color: #d32f2f; /* small touch of red on hover border */
+        color: #ffffff;
+      }
+      footer {
+        background-color: #5d3fd3;
+        color: #ffffff;
+        text-align: center;
+        padding: 2rem 1rem;
+      }
+      .card {
+        border-radius: 10px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        border: 1px solid rgba(212, 175, 55, 0.15); /* subtle gold border */
+        background: #ffffff;
+      }
+      .card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 30px rgba(75, 44, 193, 0.12);
+      }
+      .card-title {
+        color: #5d3fd3; /* purple headings */
+        font-weight: 700;
+      }
+      .accent {
+        color: #d4af37; /* gold accent text */
+        font-weight: 700;
+      }
+      .red-accent {
+        color: #d32f2f; /* small red touch for emphasis */
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Guided Scholar School</h1>
+      <nav>
+        <a href="about.html">About</a>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <section id="about" class="text-center">
+      <div class="container">
+        <h2>Welcome to Guided Scholar School</h2>
+        <p>
+          Providing quality education for a bright future. Our mission is to
+          nurture knowledge, character, and creativity, with fear of ALLAH, and
+          teaching from the Quran, in every student.
+        </p>
+      </div>
+    </section>
+
+    <section id="academics" class="bg-light text-center">
+      <div class="container">
+        <h2>Our Academics</h2>
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 p-3">
+              <h5 class="card-title">Creche</h5>
+              <p class="card-text">
+                Gentle early-years care and play-based learning to build social,
+                emotional and motor skills in a safe, nurturing environment.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 p-3">
+              <h5 class="card-title">Primary School</h5>
+              <p class="card-text">
+                Strong foundational literacy and numeracy delivered through
+                interactive lessons, hands-on activities and character building.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4">
+            <div class="card h-100 p-3">
+              <h5 class="card-title">Extracurriculars</h5>
+              <p class="card-text">
+                Encouraging talents in sports, arts, and clubs to build
+                well-rounded students. We also engage students in karate to
+                develop their bravery and confidence skills as well as inculcate
+                discipline in them.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions" class="text-center">
+      <div class="container">
+        <h2>Admissions</h2>
+        <p>
+          We welcome new pupils from Creche to Primary levels. Join our warm and
+          caring community — apply online or visit the campus for an admissions
+          tour.
+        </p>
+        <a href="mailto:admissions@guidedscholar.com" class="btn btn-primary"
+          >Apply Now</a
+        >
+      </div>
+    </section>
+
+    <section id="contact" class="bg-light text-center">
+      <div class="container">
+        <h2>Contact Us</h2>
+        <p>
+          Email us at
+          <a href="mailto:info@guidedscholar.com">info@guidedscholar.com</a> or
+          call +234 7036215470, +234 9020641851
+        </p>
+        <p>Visit us: 2, Biyi Adepegba Street, Abule-Egba, Lagos, Nigeria.</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2025 Guided Scholar School. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
